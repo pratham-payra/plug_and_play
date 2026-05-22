@@ -1,0 +1,6 @@
+data_folder/
+adjacency_and_locs/
+*.csv
+*.txt
+!Pipeline/README.txt
+!Pipeline/README_pipeline.txt
